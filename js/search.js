@@ -1,0 +1,5 @@
+export function saveRecent(search) {
+    let recent = JSON.parse(localStorage.getItem("recent")) || [];
+    recent.unshift(search);
+    localStorage.setItem("recent", JSON.stringify(recent.slice(0, 5)));
+}
